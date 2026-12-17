@@ -1,0 +1,74 @@
+{
+  "model_terbaik": "Random Forest",
+  "seed": 42,
+  "fitur": [
+    "p0",
+    "rls",
+    "laju_pdrb",
+    "tpak_l",
+    "tpak_p"
+  ],
+  "baris": {
+    "pasangan": 952,
+    "pengembangan": 833,
+    "holdout": 119
+  },
+  "kinerja_holdout": {
+    "Linear Regression": {
+      "MAE": 1.044388,
+      "RMSE": 1.372645,
+      "R2": 0.432162,
+      "n": 119.0
+    },
+    "Random Forest": {
+      "MAE": 1.033655,
+      "RMSE": 1.259092,
+      "R2": 0.522226,
+      "n": 119.0
+    },
+    "XGBoost": {
+      "MAE": 1.036466,
+      "RMSE": 1.302823,
+      "R2": 0.488462,
+      "n": 119.0
+    },
+    "Pembanding rata-rata": {
+      "MAE": 1.787452,
+      "RMSE": 2.088071,
+      "R2": -0.314009,
+      "n": 119.0
+    },
+    "Pembanding persistensi": {
+      "MAE": 0.255462,
+      "RMSE": 0.37688,
+      "R2": 0.957193,
+      "n": 119.0
+    }
+  },
+  "hiperparameter": {
+    "Linear Regression": "kuadrat terkecil dengan intersep",
+    "Random Forest": {
+      "max_depth": 11,
+      "max_features": 1,
+      "min_samples_leaf": 1,
+      "n_estimators": 476
+    },
+    "XGBoost": {
+      "colsample_bytree": 0.744025593628857,
+      "gamma": 0.22176864982235367,
+      "learning_rate": 0.07511170871284707,
+      "max_depth": 1,
+      "n_estimators": 262,
+      "reg_lambda": 0.27240233350115617,
+      "subsample": 0.6542602336662954
+    }
+  },
+  "versi": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "python": "3.13.18"
+  }
+}

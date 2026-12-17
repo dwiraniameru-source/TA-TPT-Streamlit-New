@@ -1,0 +1,120 @@
+kode_bps,provinsi,kab_kota,p0,rls,laju_pdrb,tpak_l,tpak_p,prediksi_pelatihan
+3101,DKI Jakarta,Kabupaten Kepulauan Seribu,13.03,9.26,-1.09,84.91,60.42,5.351547
+3171,DKI Jakarta,Kota Jakarta Selatan,3.03,11.95,5.2,79.2,50.47,6.914661
+3172,DKI Jakarta,Kota Jakarta Timur,4.09,11.99,4.47,78.9,50.19,7.316898
+3173,DKI Jakarta,Kota Jakarta Pusat,4.63,11.61,5.16,79.49,50.44,7.247484
+3174,DKI Jakarta,Kota Jakarta Barat,3.94,11.24,5.29,79.81,48.39,7.802693
+3175,DKI Jakarta,Kota Jakarta Utara,6.44,10.85,4.32,83.1,52.34,6.983531
+3201,Jawa Barat,Kabupaten Bogor,7.05,8.39,5.21,85.99,45.57,6.971653
+3202,Jawa Barat,Kabupaten Sukabumi,6.87,7.34,5.15,85.69,53.44,5.514076
+3203,Jawa Barat,Kabupaten Cianjur,10.14,7.33,5.14,88.86,55.61,4.283145
+3204,Jawa Barat,Kabupaten Bandung,6.19,9.15,5.04,82.71,51.25,6.453753
+3205,Jawa Barat,Kabupaten Garut,9.68,7.85,4.95,85.54,56.48,4.840779
+3206,Jawa Barat,Kabupaten Tasikmalaya,10.23,7.97,4.64,83.98,53.26,5.117789
+3207,Jawa Barat,Kabupaten Ciamis,7.39,8.1,4.97,80.8,55.64,4.789355
+3208,Jawa Barat,Kabupaten Kuningan,11.88,7.9,5.61,80.57,50.85,5.354857
+3209,Jawa Barat,Kabupaten Cirebon,11.0,7.65,5.83,86.46,51.86,4.880774
+3210,Jawa Barat,Kabupaten Majalengka,10.82,7.53,6.38,85.24,54.11,4.701325
+3211,Jawa Barat,Kabupaten Sumedang,9.1,8.74,4.05,83.74,54.65,5.637957
+3212,Jawa Barat,Kabupaten Indramayu,11.93,6.95,2.18,84.71,48.21,6.983046
+3213,Jawa Barat,Kabupaten Subang,9.49,7.46,4.81,87.76,55.83,4.502961
+3214,Jawa Barat,Kabupaten Purwakarta,8.41,8.14,4.64,86.62,46.19,7.058878
+3215,Jawa Barat,Kabupaten Karawang,7.86,8.05,4.2,83.56,43.48,9.165657
+3216,Jawa Barat,Kabupaten Bekasi,4.8,9.76,5.17,85.51,44.34,8.369558
+3217,Jawa Barat,Kabupaten Bandung Barat,10.49,8.24,4.94,87.12,48.84,6.002759
+3218,Jawa Barat,Kabupaten Pangandaran,8.75,8.1,5.12,91.31,69.11,3.384606
+3271,Jawa Barat,Kota Bogor,6.53,10.71,5.15,83.71,50.69,7.212396
+3272,Jawa Barat,Kota Sukabumi,7.2,10.38,5.11,79.54,45.67,8.068777
+3273,Jawa Barat,Kota Bandung,3.87,11.07,4.99,83.93,51.96,7.635439
+3274,Jawa Barat,Kota Cirebon,9.02,10.53,5.02,82.41,54.77,5.954954
+3275,Jawa Barat,Kota Bekasi,4.01,11.79,5.19,80.54,50.63,7.536219
+3276,Jawa Barat,Kota Depok,2.34,11.59,5.47,78.9,46.83,7.183018
+3277,Jawa Barat,Kota Cimahi,4.39,11.52,5.26,82.9,49.99,7.828759
+3278,Jawa Barat,Kota Tasikmalaya,11.1,9.63,5.22,83.54,54.03,5.625684
+3279,Jawa Barat,Kota Banjar,5.85,8.83,5.47,82.35,52.16,6.306346
+3301,Jawa Tengah,Kabupaten Cilacap,10.68,7.4,2.7,83.55,52.28,5.897574
+3302,Jawa Tengah,Kabupaten Banyumas,11.95,7.91,5.35,85.44,50.62,4.842594
+3303,Jawa Tengah,Kabupaten Purbalingga,14.18,7.36,4.57,86.48,62.25,3.494987
+3304,Jawa Tengah,Kabupaten Banjarnegara,14.71,6.87,5.15,87.45,58.96,3.88956
+3305,Jawa Tengah,Kabupaten Kebumen,15.71,7.87,5.38,88.08,66.46,2.834006
+3306,Jawa Tengah,Kabupaten Purworejo,10.87,8.65,4.84,84.64,62.87,4.461417
+3307,Jawa Tengah,Kabupaten Wonosobo,15.28,6.9,4.62,87.55,61.97,3.556905
+3308,Jawa Tengah,Kabupaten Magelang,10.83,7.83,5.08,87.51,67.9,3.564035
+3309,Jawa Tengah,Kabupaten Boyolali,9.63,8.17,4.69,84.67,65.85,4.448977
+3310,Jawa Tengah,Kabupaten Klaten,12.04,9.29,5.17,84.73,64.0,4.229446
+3311,Jawa Tengah,Kabupaten Sukoharjo,7.47,10.01,4.99,79.64,56.92,5.10116
+3312,Jawa Tengah,Kabupaten Wonogiri,10.71,7.68,4.97,88.0,67.63,3.549938
+3313,Jawa Tengah,Kabupaten Karanganyar,9.59,9.26,5.56,85.07,64.27,4.597673
+3314,Jawa Tengah,Kabupaten Sragen,12.41,7.88,5.43,84.19,65.1,3.969
+3315,Jawa Tengah,Kabupaten Grobogan,11.43,7.29,5.45,90.17,63.01,3.345498
+3316,Jawa Tengah,Kabupaten Blora,11.42,7.26,3.1,85.38,61.75,4.049185
+3317,Jawa Tengah,Kabupaten Rembang,14.02,7.73,5.09,87.23,61.76,3.297749
+3318,Jawa Tengah,Kabupaten Pati,9.17,7.82,5.17,88.61,65.08,3.916855
+3319,Jawa Tengah,Kabupaten Kudus,7.23,9.35,2.83,83.36,67.86,4.25047
+3320,Jawa Tengah,Kabupaten Jepara,6.09,8.27,4.26,86.16,57.69,4.996589
+3321,Jawa Tengah,Kabupaten Demak,11.89,8.28,5.12,86.06,58.56,4.342789
+3322,Jawa Tengah,Kabupaten Semarang,6.96,8.16,4.78,87.09,71.67,3.930428
+3323,Jawa Tengah,Kabupaten Temanggung,8.67,7.53,5.02,87.61,68.52,3.83132
+3324,Jawa Tengah,Kabupaten Kendal,9.35,7.74,5.47,87.16,66.45,3.690171
+3325,Jawa Tengah,Kabupaten Batang,8.73,7.08,6.09,88.96,66.81,4.574096
+3326,Jawa Tengah,Kabupaten Pekalongan,8.95,7.48,5.08,87.33,65.13,3.875118
+3327,Jawa Tengah,Kabupaten Pemalang,14.92,6.56,5.18,85.15,59.09,4.36892
+3328,Jawa Tengah,Kabupaten Tegal,6.81,7.36,5.13,82.33,64.47,4.857106
+3329,Jawa Tengah,Kabupaten Brebes,15.6,6.41,5.08,88.09,55.38,3.456741
+3371,Jawa Tengah,Kota Magelang,5.94,11.43,5.6,77.91,57.68,5.287233
+3372,Jawa Tengah,Kota Surakarta,8.31,11.25,5.62,78.93,56.45,5.313195
+3373,Jawa Tengah,Kota Salatiga,4.57,11.48,5.41,80.18,61.65,5.872035
+3374,Jawa Tengah,Kota Semarang,4.03,11.05,5.68,79.92,60.24,6.336684
+3375,Jawa Tengah,Kota Pekalongan,6.71,9.34,5.35,85.54,66.48,4.802186
+3376,Jawa Tengah,Kota Tegal,7.64,9.28,5.27,83.51,55.63,5.155596
+3401,DI Yogyakarta,Kabupaten Kulon Progo,15.62,9.2,4.77,84.69,72.66,3.660929
+3402,DI Yogyakarta,Kabupaten Bantul,11.66,9.81,5.04,82.77,67.15,4.089176
+3403,DI Yogyakarta,Kabupaten Gunung Kidul,15.18,7.35,4.81,86.6,67.51,2.984048
+3404,DI Yogyakarta,Kabupaten Sleman,7.46,11.33,5.19,82.86,63.99,5.288594
+3471,DI Yogyakarta,Kota Yogyakarta,6.26,12.12,5.05,77.43,64.19,5.860511
+3501,Jawa Timur,Kabupaten Pacitan,13.08,7.9,4.34,90.3,82.93,2.769319
+3502,Jawa Timur,Kabupaten Ponorogo,9.11,7.8,4.74,87.19,70.46,3.514827
+3503,Jawa Timur,Kabupaten Trenggalek,10.5,7.92,4.71,89.94,70.27,3.235158
+3504,Jawa Timur,Kabupaten Tulungagung,6.28,8.68,4.86,87.99,63.29,4.49415
+3505,Jawa Timur,Kabupaten Blitar,8.16,7.87,4.44,87.26,57.41,4.535065
+3506,Jawa Timur,Kabupaten Kediri,9.95,8.26,4.95,86.69,55.76,4.793507
+3507,Jawa Timur,Kabupaten Malang,8.98,7.8,4.96,87.02,58.74,4.338457
+3508,Jawa Timur,Kabupaten Lumajang,8.65,7.27,4.52,88.5,53.91,5.003672
+3509,Jawa Timur,Kabupaten Jember,9.01,6.54,4.86,87.96,59.84,4.237166
+3510,Jawa Timur,Kabupaten Banyuwangi,6.54,7.78,4.68,88.01,62.87,4.415784
+3511,Jawa Timur,Kabupaten Bondowoso,12.6,6.53,4.87,89.86,60.97,3.600436
+3512,Jawa Timur,Kabupaten Situbondo,11.51,6.93,4.81,89.85,64.13,3.304967
+3513,Jawa Timur,Kabupaten Probolinggo,16.45,6.31,4.82,88.74,58.3,3.621895
+3514,Jawa Timur,Kabupaten Pasuruan,8.63,7.46,5.34,87.51,63.27,4.184413
+3515,Jawa Timur,Kabupaten Sidoarjo,4.53,10.91,5.54,82.54,54.23,7.016015
+3516,Jawa Timur,Kabupaten Mojokerto,9.37,9.13,5.29,87.06,60.88,4.415297
+3517,Jawa Timur,Kabupaten Jombang,8.6,8.78,5.15,85.48,58.2,4.837776
+3518,Jawa Timur,Kabupaten Nganjuk,10.17,8.25,4.93,84.35,55.22,5.1747
+3519,Jawa Timur,Kabupaten Madiun,10.63,8.2,4.68,85.4,59.73,4.550962
+3520,Jawa Timur,Kabupaten Magetan,9.32,8.69,4.79,86.42,68.12,3.849464
+3521,Jawa Timur,Kabupaten Ngawi,13.81,7.84,4.64,86.19,65.64,3.407137
+3522,Jawa Timur,Kabupaten Bojonegoro,11.69,7.59,1.67,88.26,59.53,4.508941
+3523,Jawa Timur,Kabupaten Tuban,14.36,7.53,3.86,89.92,59.41,3.850787
+3524,Jawa Timur,Kabupaten Lamongan,12.16,8.48,4.81,89.0,60.78,4.135795
+3525,Jawa Timur,Kabupaten Gresik,10.32,10.03,4.79,86.8,56.37,5.372362
+3526,Jawa Timur,Kabupaten Bangkalan,18.66,6.01,1.94,84.17,57.37,4.889302
+3527,Jawa Timur,Kabupaten Sampang,20.83,5.08,1.71,87.54,60.1,3.312526
+3528,Jawa Timur,Kabupaten Pamekasan,13.41,7.17,4.88,87.27,71.42,2.709897
+3529,Jawa Timur,Kabupaten Sumenep,17.78,6.1,3.77,87.24,69.82,2.802121
+3571,Jawa Timur,Kota Kediri,6.51,10.92,3.43,80.99,60.55,5.411655
+3572,Jawa Timur,Kota Blitar,6.75,10.82,5.33,82.02,59.23,5.413049
+3573,Jawa Timur,Kota Malang,3.91,11.14,5.41,79.5,55.86,6.639096
+3574,Jawa Timur,Kota Probolinggo,6.18,9.72,5.15,82.44,53.09,6.491945
+3575,Jawa Timur,Kota Pasuruan,6.32,9.94,5.45,82.98,62.58,5.165789
+3576,Jawa Timur,Kota Mojokerto,5.57,11.38,5.32,84.06,61.61,5.453104
+3577,Jawa Timur,Kota Madiun,4.38,12.11,5.73,78.87,62.81,5.859828
+3578,Jawa Timur,Kota Surabaya,3.96,10.89,5.76,81.92,59.48,6.528556
+3579,Jawa Timur,Kota Batu,3.06,9.87,5.04,87.33,59.65,5.523614
+3601,Banten,Kabupaten Pandeglang,9.18,7.16,2.75,83.45,49.49,7.419897
+3602,Banten,Kabupaten Lebak,8.44,6.61,2.95,87.26,57.53,4.840985
+3603,Banten,Kabupaten Tangerang,6.55,9.06,5.0,84.29,46.78,7.603556
+3604,Banten,Kabupaten Serang,4.51,7.88,4.78,83.05,51.86,7.727343
+3671,Banten,Kota Tangerang,5.43,11.14,5.04,82.13,49.79,8.019203
+3672,Banten,Kota Cilegon,3.75,10.39,4.84,78.06,43.26,7.696477
+3673,Banten,Kota Serang,5.65,8.93,4.71,84.38,53.21,6.327415
+3674,Banten,Kota Tangerang Selatan,2.36,11.86,5.02,76.58,40.01,6.354566
